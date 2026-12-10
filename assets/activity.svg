@@ -378,4 +378,5 @@
 <rect x="856.1" y="170" width="12" height="10" rx="1.5" fill="#26362c" transform="rotate(0.2 862.1 175)"/>
 <rect x="856.1" y="183" width="12" height="10" rx="1.5" fill="#405c47" transform="rotate(-0.3 862.1 188)"/>
 <rect x="856.1" y="196" width="12" height="10" rx="1.5" fill="#405c47" transform="rotate(-1.2 862.1 201)"/>
+<rect x="856.1" y="209" width="12" height="10" rx="1.5" fill="#26362c" transform="rotate(-0.3 862.1 214)"/>
 <text x="28" y="260" font-family="monospace" font-size="10" fill="#91af95">WEEKLY ACTIVITY / DAILY CONTRIBUTIONS</text></svg>
